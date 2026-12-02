@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-
 import '../data/destinations.dart';
 import '../widgets/destination_card.dart';
+import 'details_screen.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -28,10 +28,15 @@ class _HomeScreenState extends State<HomeScreen> {
           final d = destinations[index];
           return DestinationCard(
             destination: d,
-            onTap: () {
-              // Temporaire : l'écran de détails vient après
-              ScaffoldMessenger.of(context)
-                  .showSnackBar(SnackBar(content: Text(d.name)));
+            onTap: () async {
+              await Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (_) => DetailsScreen(destination: d),
+                ),
+              );
+              if (!mounted) return;
+              setState(() {}); // rafraîchir l'accueil (icône favori)
             },
           );
         },
