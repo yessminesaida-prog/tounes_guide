@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+
 import '../data/destinations.dart';
 import '../widgets/destination_card.dart';
 
@@ -29,9 +30,8 @@ class _HomeScreenState extends State<HomeScreen> {
             destination: d,
             onTap: () {
               // Temporaire : l'écran de détails vient après
-              ScaffoldMessenger.of(context).showSnackBar(
-                SnackBar(content: Text(d.name)),
-              );
+              ScaffoldMessenger.of(context)
+                  .showSnackBar(SnackBar(content: Text(d.name)));
             },
           );
         },
