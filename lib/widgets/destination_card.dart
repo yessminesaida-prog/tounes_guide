@@ -22,7 +22,18 @@ class DestinationCard extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             Expanded(
-              child: Image.asset(destination.imagePath, fit: BoxFit.cover),
+              child: Stack(
+                fit: StackFit.expand,
+                children: [
+                  Image.asset(destination.imagePath, fit: BoxFit.cover),
+                  if (destination.isFavorite)
+                    const Positioned(
+                      top: 8,
+                      right: 8,
+                      child: Icon(Icons.favorite, color: Colors.red),
+                    ),
+                ],
+              ),
             ),
             Padding(
               padding: const EdgeInsets.all(8),
