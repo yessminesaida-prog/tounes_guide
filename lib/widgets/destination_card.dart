@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+
 import '../models/destination.dart';
 
 class DestinationCard extends StatelessWidget {
@@ -25,7 +26,13 @@ class DestinationCard extends StatelessWidget {
               child: Stack(
                 fit: StackFit.expand,
                 children: [
-                  Image.asset(destination.imagePath, fit: BoxFit.cover),
+                  Hero(
+                    tag: destination.id,
+                    child: Image.asset(
+                      destination.imagePath,
+                      fit: BoxFit.cover,
+                    ),
+                  ),
                   if (destination.isFavorite)
                     const Positioned(
                       top: 8,

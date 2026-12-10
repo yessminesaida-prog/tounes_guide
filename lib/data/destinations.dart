@@ -28,4 +28,33 @@ final List<Destination> destinations = [
     latitude: 35.8256,
     longitude: 10.6369,
   ),
+  Destination(
+    id: '4',
+    name: 'Djerba',
+    region: 'Médenine',
+    description: 'Île aux plages dorées, connue pour Houmt Souk et la synagogue de la Ghriba.',
+    imagePath: 'assets/images/djerba.png',
+    latitude: 33.8750,
+    longitude: 10.8575,
+  ),
+  Destination(
+    id: '5',
+    name: 'Tozeur',
+    region: 'Tozeur',
+    description:
+        'Oasis aux portes du Sahara, célèbre pour ses palmeraies et son architecture en briques.',
+    imagePath: 'assets/images/tozeur.png',
+    latitude: 33.9197,
+    longitude: 8.1335,
+  ),
+  Destination(
+    id: '6',
+    name: 'Kairouan',
+    region: 'Kairouan',
+    description:
+        'Ville sainte de l\'islam, connue pour sa Grande Mosquée et sa médina.',
+    imagePath: 'assets/images/kairouan.png',
+    latitude: 35.6781,
+    longitude: 10.0963,
+  ),
 ];
